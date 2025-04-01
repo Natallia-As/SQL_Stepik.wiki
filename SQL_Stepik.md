@@ -136,7 +136,8 @@ SELECT * FROM genre;
 
 **Задание**
 
-![1задание2](https://github.com/user-attachments/assets/5f14cea6-028f-4bb8-b95e-764ad89f097b)
+![1заданиезаменить](https://github.com/user-attachments/assets/67d1fb45-456b-4b71-bc03-116034278d7a)
+
 
 **Запрос:**
 
@@ -146,5 +147,19 @@ VALUES ('Мастер и Маргарита', 'Булгаков М.А.', 670.99,
 SELECT * FROM genre;
 ```
 ![1результат3](https://github.com/user-attachments/assets/b309c902-2d61-49cc-8334-88c3127bc03d)
+
+**ИТОГОВОЕ ЗАДАНИЕ РАЗДЕЛА**
+
+![1итоговое задание](https://github.com/user-attachments/assets/825df885-a0b8-4fae-b790-6cb16a1a4a44)
+
+```
+INSERT INTO book (title, author, price, amount) 
+VALUES ('Белая гвардия', 'Булгаков М.А.', 540.50, 5),
+       ('Идиот', 'Достоевский Ф.М.', 460.00, 10),
+       ('Братья Карамазовы', 'Достоевский Ф.М.', 799.01, 2);
+SELECT * FROM book;
+```
+![1итоговое результат](https://github.com/user-attachments/assets/81475b4e-7d95-42f5-b0c4-21429a7c1176)
+
 
 
