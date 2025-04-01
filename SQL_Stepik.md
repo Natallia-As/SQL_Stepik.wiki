@@ -36,7 +36,7 @@ https://stepik.org/lesson/27115/step/1?after_pass_reset=true&unit=8685
 ![рекоменд](https://github.com/user-attachments/assets/a455be0b-3822-4b75-ae85-44a4cc5dadf8)
 ![буук типы данных](https://github.com/user-attachments/assets/1b0bbf89-146c-49a9-bd60-0ceb58a884f2)
 
-## Создание таблицы
+## 4. Создание таблицы
 
 Для создания таблицы используется SQL-запрос. В нем указывается какая таблица создается, из каких атрибутов(полей) она состоит и какой тип данных имеет каждое поле, при необходимости указывается описание полей (ключевое поле и т.д.). Его структура :
 
@@ -53,10 +53,12 @@ https://stepik.org/lesson/27115/step/1?after_pass_reset=true&unit=8685
 
 Запрос:
 
-`CREATE TABLE genre(`
-    `genre_id INT PRIMARY KEY AUTO_INCREMENT, `
-    `name_genre VARCHAR(30)`
-`);`
+```
+CREATE TABLE genre(
+     genre_id INT PRIMARY KEY AUTO_INCREMENT, 
+     name_genre VARCHAR(30)
+);
+```
 
 Созданная таблица - пустая.
 
@@ -80,5 +82,5 @@ CREATE TABLE book(
 );
 ```
 
-## Вставка записи в таблицу
+## 5. Вставка записи в таблицу
 
