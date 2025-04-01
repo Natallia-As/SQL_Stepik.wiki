@@ -161,5 +161,4 @@ SELECT * FROM book;
 ```
 ![1итоговое результат](https://github.com/user-attachments/assets/81475b4e-7d95-42f5-b0c4-21429a7c1176)
 
-
-
+# 1.2 Выборка данных
