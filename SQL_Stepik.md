@@ -70,13 +70,15 @@ SQL-запрос можно писать на нескольких строка�
 
 ![1задание создать таблицу](https://github.com/user-attachments/assets/9b348f62-fc19-4137-bd67-020f79d1bc7c)
 
-`CREATE TABLE book(
+```
+CREATE TABLE book(
     book_id INT PRIMARY KEY AUTO_INCREMENT, 
     title VARCHAR(50),
     author VARCHAR(30),
     price DECIMAL(8, 2),
     amount INT
-);`
+);
+```
 
 ## Вставка записи в таблицу
 
