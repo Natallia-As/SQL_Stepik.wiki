@@ -201,6 +201,18 @@ SELECT * FROM book;
 SELECT title, amount FROM book;
 ```
 
+![1 2 5result](https://github.com/user-attachments/assets/649fb154-7e88-4018-9f33-8886fd13f5b9)
+
+![1 2 6zadanie](https://github.com/user-attachments/assets/4834745e-37eb-4b44-94be-9e8e9873ce97)
+
+**Запрос**
+
+```
+SELECT author, title, price FROM book;
+```
+
+![1 2 7zapros](https://github.com/user-attachments/assets/d7a4594e-b602-4c31-b309-ce2ca7dd6d19)
+
 
 
 
