@@ -164,5 +164,19 @@ SELECT * FROM book;
 ![1итоговое результат](https://github.com/user-attachments/assets/81475b4e-7d95-42f5-b0c4-21429a7c1176)
 
 ## 1.2 Выборка данных
+### 1). Выборка всех данных из таблицы
+![1 2 1-ВЫБОРКА днных из таблицы](https://github.com/user-attachments/assets/1308c9b7-5dc7-45c7-8fbd-1a1a6db543be)
+**Пример**
+Выбрать все записи таблицы book .
+*Запрос:*
+`SELECT * FROM book;`
+![1 2 2задание](https://github.com/user-attachments/assets/8d31da51-cc98-4daa-9037-9f3fc429170b)
+*Запрос:*
+`SELECT * FROM book;`
+![1 2 3ответ](https://github.com/user-attachments/assets/5974f61a-d351-4385-808b-989c11802eee)
+
+
+
+
 
 
