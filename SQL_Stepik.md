@@ -724,7 +724,7 @@ FROM book
 WHERE (price BETWEEN 540.50 AND 800) AND amount IN (2, 3, 5, 7);
 ```
 
-Результат:
+*Результат:*
 
 ![1 2 18 result](https://github.com/user-attachments/assets/fa33dd44-925b-481c-ac24-c21f06018b58)
 
@@ -871,7 +871,7 @@ title LIKE 'б%'
 
 *Запрос:*
 
-```
+```shell
 SELECT title FROM book 
 WHERE title LIKE "_____"
 ```
@@ -893,7 +893,7 @@ WHERE title LIKE "_____"
 
 *Запрос:*
 
-```
+```shell
 SELECT title FROM book 
 WHERE title LIKE "______%";
 /* эквивалентные условия 
@@ -934,6 +934,7 @@ WHERE   title LIKE "_% и _%" /*отбирает слово И внутри на
 
 *Результат:*
 
+```
 +-----------------------+
 | title                 |
 +-----------------------+
@@ -982,7 +983,32 @@ ORDER BY title;
 
 ![1 2 21 result](https://github.com/user-attachments/assets/8215ebe6-82a7-4f9a-9a4f-e6f431143ee9)
 
+**Задание**  
 
+Придумайте один или несколько запросов к нашей таблице `book`. Проверьте, правильно ли они работают.
+
+При желании можно формулировку запросов  разместить в комментариях.
+
+Размещенные задания можно использовать для закрепления материала урока.
+
+Оценивайте понравившиеся Вам запросы.
+
+В последнем модуле создан отдельный урок, в котором мы разместим запросы, набравшие наибольшее количество лайков. 
+
+![1 2 22book](https://github.com/user-attachments/assets/59450ce3-bc12-4fe1-a03e-0dd2b969d67b)
+
+*Запрос:*
+
+```shell
+SELECT author, title, price, amount AS Количество
+FROM book
+WHERE (price < 750) AND (amount BETWEEN 2 AND 14)
+ORDER BY author, amount DESC;
+```
+   
+*Результат:*
+
+![1 2 23result](https://github.com/user-attachments/assets/5cdfa888-e133-42e0-b733-877396c4b0f1)
 
 
 
