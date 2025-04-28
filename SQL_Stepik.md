@@ -1205,7 +1205,7 @@ GROUP BY author;
 SELECT author, MIN(price) AS min_price
 FROM book
 GROUP BY author;
-``
+```
 
 *Результат:*
 
