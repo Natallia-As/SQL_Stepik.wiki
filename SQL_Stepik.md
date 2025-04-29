@@ -2,7 +2,7 @@ https://stepik.org/lesson/27115/step/1?after_pass_reset=true&unit=8685
 
 # ОСНОВЫ РЕЛЯЦИОННОЙ МОДЕЛИ И SQL
 
-## 1.1 Отношение (таблица)
+## 1.1 ОТНОШЕНИЕ (таблица)
 
 ### 1). Основные понятия реляционных баз данных
 
@@ -173,7 +173,7 @@ SELECT * FROM book;
 
 ![1итоговое результат](https://github.com/user-attachments/assets/81475b4e-7d95-42f5-b0c4-21429a7c1176)
 
-## 1.2 Выборка данных
+## 1.2 ВЫБОРКА ДАННЫХ
 
 ### 1). Выборка всех данных из таблицы
 
@@ -1016,7 +1016,7 @@ ORDER BY author, amount DESC;
 
 ![1 2 23result](https://github.com/user-attachments/assets/5cdfa888-e133-42e0-b733-877396c4b0f1)
 
-## 1.3 Запросы, групповые операции  
+## 1.3 ЗАПРОСЫ, ГРУППОВЫЕ ОПЕРАЦИИ  
 
 ### 1). Выбор уникальных элементов столбца
 
@@ -1541,4 +1541,4 @@ GROUP BY Буква;
 
 ![1 3 13result](https://github.com/user-attachments/assets/e5e765f2-6363-45f4-8e7d-5f23ed6d00b9)
 
-
+## 1.4 ВЛОЖЕННЫЕ ЗАПРОСЫ
