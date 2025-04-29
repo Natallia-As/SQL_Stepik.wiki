@@ -1911,7 +1911,7 @@ WHERE amount < ANY(SELECT amount FROM book);
 
 ![1 4 5result](https://github.com/user-attachments/assets/a0899fa1-9f40-48a8-89dc-98777961452f)
 
-** Итоговое задание**
+**Итоговое задание**
 
 Придумайте запрос к нашей таблице `book`, используя вложенные запросы. Проверьте, правильно ли они работают.
 
@@ -1933,7 +1933,7 @@ FROM book;
 
 *Результат:*
 
-![1 4 6кыгде](https://github.com/user-attachments/assets/3037b50b-ff73-49b6-879d-b5c77c934cbd)
+![1 4 6кыгде](https://github.com/user-attachments/assets/67700fc6-f93c-4505-a810-4c0807ddddfc)
 
 **Объяснение запроса:**
 
